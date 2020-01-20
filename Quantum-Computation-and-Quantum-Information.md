@@ -44,23 +44,23 @@ PSPACE:可以利用较少的空间资源解决的问题，对时间资源不做�
 
 #### 张量积
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}&space;z(|v\rangle \otimes|w\rangle)=(z|v\rangle) \otimes|w\rangle=|v\rangle \otimes(z|w\rangle)" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}&space;z(|v\rangle\otimes|w\rangle)=(z|v\rangle)\otimes|w\rangle=|v\rangle\otimes(z|w\rangle)" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left(\left|v_{1}\right\rangle+\left|v_{2}\right\rangle\right) \otimes|w\rangle=\left|v_{1}\right\rangle \otimes|w\rangle+\left|v_{2}\right\rangle \otimes|w\rangle" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left(\left|v_{1}\right\rangle+\left|v_{2}\right\rangle\right)\otimes|w\rangle=\left|v_{1}\right\rangle\otimes|w\rangle+\left|v_{2}\right\rangle\otimes|w\rangle" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}|v\rangle \otimes\left(\left|w_{1}\right\rangle+\left|w_{2}\right\rangle\right)=|v\rangle \otimes\left|w_{1}\right\rangle+|v\rangle \otimes\left|w_{2}\right\rangle" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}|v\rangle\otimes\left(\left|w_{1}\right\rangle+\left|w_{2}\right\rangle\right)=|v\rangle\otimes\left|w_{1}\right\rangle+|v\rangle\otimes\left|w_{2}\right\rangle" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}(A \otimes B)(|v\rangle \otimes|w\rangle) \equiv A|v\rangle \otimes B|w\rangle" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}(A\otimes&space;B)(|v\rangle\otimes|w\rangle)\equiv&space;A|v\rangle\otimes&space;B|w\rangle" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}(A \otimes B)\left(\sum_{i} a_{i}\left|v_{i}\right\rangle \otimes\left|w_{i}\right\rangle\right) \equiv \sum_{i} a_{i} A\left|v_{i}\right\rangle \otimes B\left|w_{i}\right\rangle" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}(A&space;\otimes&space;B)\left(\sum_{i}a_{i}\left|v_{i}\right\rangle\otimes\left|w_{i}\right\rangle\right)\equiv\sum_{i}a_{i}A\left|v_{i}\right\rangle\otimesB\left|w_{i}\right\rangle" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}C=\sum_{i} c_{i} A_{i} \otimes B_{i}" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}C=\sum_{i}c_{i}A_{i}\otimes&space;B_{i}" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left(\sum_{i} c_{i} A_{i} \otimes B_{i}\right)|v\rangle \otimes|w\rangle \equiv \sum_{i} c_{i} A_{i}|v\rangle \otimes B_{i}|w\rangle" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left(\sum_{i}c_{i}A_{i}\otimes&space;B_{i}\right)|v\rangle\otimes|w\rangle\equiv\sum_{i}c_{i}A_{i}|v\rangle\otimesB_{i}|w\rangle" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left(\sum_{i} a_{i}\left|v_{i}\right\rangle \otimes\left|w_{i}\right\rangle, \sum_{j} b_{j}\left|v_{j}^{\prime}\right\rangle \otimes\left|w_{j}^{\prime}\right\rangle\right) \equiv \sum_{i j} a_{i}^{*} b_{j}\left\langle v_{i} | v_{j}^{\prime}\right\rangle\left\langle w_{i} | w_{j}^{\prime}\right\rangle" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left(\sum_{i}a_{i}\left|v_{i}\right\rangle\otimes\left|w_{i}\right\rangle,\sum_{j}b_{j}\left|v_{j}^{\prime}\right\rangle\otimes\left|w_{j}^{\prime}\right\rangle\right)\equiv\sum_{ij}a_{i}^{*}b_{j}\left\langle&space;v_{i}|v_{j}^{\prime}\right\rangle\left\langlew_{i}|w_{j}^{\prime}\right\rangle" />
 
-<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left.A \otimes B \equiv\left[\begin{array}{cccc}{A_{11} B} & {A_{12} B} & {\ldots} & {A_{1 n} B} \\ {A_{21} B} & {A_{22} B} & {\ldots} & {A_{2 n} B} \\ {\vdots} & {\vdots} & {\vdots} & {\vdots} \\ {A_{m 1} B} & {A_{m 2} B} & {\ldots} & {A_{m n} B}\end{array}\right]\right\} m p" />
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left.A\otimes&space;B\equiv\left[\begin{array}{cccc}{A_{11}B}&{A_{12}B}&{\ldots}{A_{1n}B}\\{A_{21}B}&{A_{22}B}&{\ldots}&{A_{2n}B}\\{\vdots}&{\vdots}&{\vdots}&{\vdots}\\{A_{m1}B}&{A_{m2}B}&{\ldots}&{A_{mn}B}\end{array}\right]\right\}mp" />
 
 
 
