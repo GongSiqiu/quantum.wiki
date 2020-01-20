@@ -11,10 +11,8 @@
 ### Bloch球
 
 单量子比特可以使用Bloch球表示
-$$
-|\psi\rangle=\cos \frac{\theta}{2}|0\rangle+ e^{i \varphi} \sin \frac{\theta}
-{2}|1\rangle
-$$
+
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}&space;|\psi\rangle=\cos&space;\frac{\theta}{2}|0\rangle&plus;&space;e^{i&space;\varphi}&space;\sin&space;\frac{\theta}&space;{2}|1\rangle" title="|\psi\rangle=\cos \frac{\theta}{2}|0\rangle+ e^{i \varphi} \sin \frac{\theta} {2}|1\rangle" />
 
 ![bloch](./image/bloch.png)
 
