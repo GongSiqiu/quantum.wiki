@@ -46,7 +46,9 @@ PSPACE:可以利用较少的空间资源解决的问题，对时间资源不做�
 
 <img src="https://latex.codecogs.com/gif.latex?\dpi{300}&space;z(|v\rangle\otimes|w\rangle)=(z|v\rangle)\otimes|w\rangle=|v\rangle\otimes(z|w\rangle)" />
 
+
 <img src="https://latex.codecogs.com/gif.latex?\dpi{300}\left(\left|v_{1}\right\rangle+\left|v_{2}\right\rangle\right)\otimes|w\rangle=\left|v_{1}\right\rangle\otimes|w\rangle+\left|v_{2}\right\rangle\otimes|w\rangle" />
+
 
 <img src="https://latex.codecogs.com/gif.latex?\dpi{300}|v\rangle\otimes\left(\left|w_{1}\right\rangle+\left|w_{2}\right\rangle\right)=|v\rangle\otimes\left|w_{1}\right\rangle+|v\rangle\otimes\left|w_{2}\right\rangle" />
 
