@@ -11,10 +11,8 @@
 ### Bloch球
 
 单量子比特可以使用Bloch球表示
-$$
-|\psi\rangle=\cos \frac{\theta}{2}|0\rangle+ e^{i \varphi} \sin \frac{\theta}
-{2}|1\rangle
-$$
+
+<img src="https://latex.codecogs.com/gif.latex?\dpi{300}&space;|\psi\rangle=\cos&space;\frac{\theta}{2}|0\rangle&plus;&space;e^{i&space;\varphi}&space;\sin&space;\frac{\theta}&space;{2}|1\rangle" title="|\psi\rangle=\cos \frac{\theta}{2}|0\rangle+ e^{i \varphi} \sin \frac{\theta} {2}|1\rangle" />
 
 ![bloch](./image/bloch.png)
 
@@ -40,7 +38,7 @@ PSPACE:可以利用较少的空间资源解决的问题，对时间资源不做�
 2. 辨别量子力学中动态过程的基本类别
 3. 量化进行动态处理引起的资源交换
 
-##　量子力学简介
+## 量子力学简介
 
 ### 线性代数
 
