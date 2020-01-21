@@ -106,5 +106,22 @@ $$
    i\hbar\frac{d|\psi\rangle}{dt}=\hat{H}|\psi\rangle
    $$
 
-3. 量子测量通过测量算符集$\left\lbrace M_{m}\right\rbrace$描述。它们是作用在正在被测量的态空间上的算符。下标$m$代表实验中可能出现的测量结果
+3. 量子测量通过测量算符集$\left\lbrace M_{m}\right\rbrace$描述。它们是作用在正在被测量的态空间上的算符。下标$m$代表实验中可能出现的测量结果。如果在测量前一个时刻量子体系的状态为$|\psi\rangle$，那么测量结果$m$的出现概率为
+   $$
+   p(m)=\langle\psi|M_m^\dagger M_m|\psi\rangle
+   $$
+   测量之后的量子态为
+   $$
+   \frac{M_m|\psi\rangle}{\sqrt{\langle\psi|M_m^\dagger M_m|\psi\rangle}}
+   $$
+   测量算符满足完备性条件
+   $$
+   \sum_{m} M_{m}^{\dagger} M_{m}=I
+   $$
+   
+   完备性方程展示了概率和为一的事实
+   $$
+   1=\sum_{m} p(m)=\sum_{m}\left\langle\psi\left|M_{m}^{\dagger} M_{m}\right| \psi\right\rangle
+   $$
 
+ 
