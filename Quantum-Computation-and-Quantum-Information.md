@@ -85,24 +85,9 @@ $$
 
 
 $$
-A\otimes B \equiv\left\.\left[\begin{array}{cccc}{A_{11} B} & {A_{12} B} & {\dots} & {A_{1 n} B} \\\\ {A_{21} B} & {A_{22} B} & {\dots} & {A_{2 n} B} \\\\ {\vdots} & {\vdots} & {\vdots} & {\vdots} \\\\ {A_{m 1} B} & {A_{m 2} B} & {\dots} & {A_{m n} B}\end{array} \right] \right\} m p
+A\otimes B \equiv\left[\begin{array}{cccc}{A_{11} B} & {A_{12} B} & {\dots} & {A_{1 n} B} \\\\ {A_{21} B} & {A_{22} B} & {\dots} & {A_{2 n} B} \\\\ {\vdots} & {\vdots} & {\vdots} & {\vdots} \\\\ {A_{m 1} B} & {A_{m 2} B} & {\dots} & {A_{m n} B}\end{array} \left\.\right] \right\} m p
 $$
 
-$$
-\left\{
-\begin{array}{l}
-{d^2x \over dt^2}
-     + ( {{A+B} \over r^2} + {C \over r''^2} ) x
-     + C ( {1 \over r'^2} - {1 \over r''^2} ) x' = 0,\\
-{d^2y \over dt^2}
-     + ( {{A+B} \over r^2} + {C \over r''^2} ) y
-     + C ( {1 \over r'^2} - {1 \over r''^2} ) y' = 0,\\
-{d^2z \over dt^2}
-     + ( {{A+B} \over r^2} + {C \over r''^2} ) z
-     + C ( {1 \over r'^2} - {1 \over r''^2} ) z' = 0;
-\end{array}
-\right.
-$$
 
 ### 量子力学
 
