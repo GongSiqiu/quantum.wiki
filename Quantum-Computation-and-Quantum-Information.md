@@ -1,6 +1,6 @@
 本页为Quantum Computation and Quantum Information读书笔记
 
-书籍结构如下
+本书结构如下
 
 ![structure](./image/structure.png)
 
@@ -49,8 +49,6 @@ $$
 z(|v\rangle \otimes|w\rangle)=(z|v\rangle) \otimes|w\rangle=|v\rangle \otimes(z|w\rangle)
 $$
 
-
-
 $$
 \left(\left|v_{1}\right\rangle+\left|v_{2}\right\rangle\right) \otimes|w\rangle=\left|v_{1}\right\rangle \otimes|w\rangle+\left|v_{2}\right\rangle \otimes|w\rangle
 $$
@@ -91,7 +89,7 @@ $$
 
 ### 量子力学
 
-态矢量表述
+#### 量子力学基本定理
 
 1. 对于任意一个孤立的物理体系而言，都有一个与之对应，可以定义内积的矢量空间，即Hilbert空间。该空间被称为这个系统的态空间。这个体系可以被态空间中的单位矢量，态矢量完全描述。
 
@@ -125,3 +123,30 @@ $$
    $$
 
  
+
+#### 投影测量
+
+投影测量通过一个可观测量$M$描述。它是被观测系统态空间中的厄米算符。这个可观测量具有谱分解
+$$
+M=\sum_{m} m P_{m}
+$$
+式中$P_m$是投影到$M$本征空间，本征值为$m$的投影算符。测量的可能结果与可观测量的本征值$m$相关。当测量$|\psi\rangle$时，得到测量结果$m$的概率为
+$$
+p(m)=\left\langle\psi\left|P_{m}\right| \psi\right\rangle
+$$
+得到测量结果$m$后，量子体系的态立刻变为
+$$
+\frac{P_{m}|\psi\rangle}{\sqrt{p(m)}}
+$$
+
+#### Heisenberg不确定性原理
+
+$$
+[\Delta(M)]^{2} =\left\langle(M-\langle M\rangle)^{2}\right\rangle =\left\langle M^{2}\right\rangle-\langle M\rangle^{2}
+$$
+
+$$
+\Delta(C) \Delta(D) \geq \frac{|\langle\psi|[C, D]| \psi\rangle|}{2}
+$$
+
+对Heisenberg不确定性原理的正确理解是如果我们制备大量处于相同态的量子体系，$|\psi\rangle$,然后对其中的一些系统进行$C$测量，对另外一些系统进行$D$测量。$C$测量结果的标准差$\Delta C$乘上$D$测量结果的标准差$\Delta D$将会满足上式。
