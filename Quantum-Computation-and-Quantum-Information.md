@@ -226,3 +226,19 @@ $$
 
 1. $\rho$的迹为1
 2. $\rho$为正定算符
+
+#### 混态的Bloch球
+
+$$
+\rho=\frac{I+\vec{r} \cdot \vec{\sigma}}{2}
+$$
+
+$\vec{r}$为模小于等于1的实三维向量
+
+当且仅当$\|\vec{r}\|=1$时为纯态
+
+#### 约化密度算符
+
+$$
+\rho^{A} \equiv \operatorname{tr}_{B}\left(\rho^{A B}\right)
+$$
