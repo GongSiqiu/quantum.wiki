@@ -245,6 +245,8 @@ $$
 
 #### Schmidt 分解和纯化
 
+##### Schmidt分解
+
 假设$|\psi\rangle$是复合体系$AB$的一个纯态，那么存在$A$中正交态$|i_A\rangle$和$B$中正交态$|i_B\rangle$满足
 $$
 |\psi\rangle=\sum_{i} \lambda_{i}\left|i_{A}\right\rangle\left|i_{B}\right\rangle
@@ -253,3 +255,44 @@ $$
 
  通过这个结果我们可以发现$\rho^{A}=\sum_{i} \lambda_{i}^{2}\left|i_{A}\right\rangle\left\langle i_{A}\right|$,而$\rho^{B}=\sum_{i} \lambda_{i}^{2}\left|i_{B}\right\rangle\left\langle i_{B}\right|$。因此$\rho^A$和$\rho^B$的本征值相同。
 
+##### 态纯化
+
+对于量子体系$A$中一个给定的态$\rho^A$，我们可以引入另一个系统$R$,并且对联合体系 $AR$ 定义纯态$|AR\rangle$满足$\rho^{A}=\operatorname{tr}_{R}(|A R\rangle\langle A R|)$。
+
+
+
+Schmidt分解与态纯化
+
+纯化体系$A$中的混态的过程是定义一个在$A$中Schmidt基对角化，Schmidt系数是被纯化的态的密度算符本征值的平方根的纯态。
+
+#### EPR 和 Bell 不等式
+
+![EPR](./image/EPR.png)
+
+Alice 和 Bob 同时随机对 Charlie制备的两粒子进行两种不同测量中的一种，所得结果表示方式如图。我们现在考察$QS + RS + RT − QT$。注意到
+$$
+QS + RS + RT − QT = (Q + R)S + (R − Q)T.
+$$
+因为$R,Q=\pm 1$,所以要么$(Q + R)S=0$，要么$(R − Q)T=0$。所以$QS + RS + RT − QT=\pm2$
+
+假设测量之前系统处于$Q = q, R = r, S = s, T = t$ 的概率为$p(q, r, s, t)$，那么
+$$
+\begin{aligned} \mathbf{E}(Q S+R S+R T-Q T) &=\sum_{q r s t} p(q, r, s, t)(q s+r s+r t-q t) \\ & \leq \sum_{q r s t} p(q, r, s, t) \times 2 \\ &=2 \end{aligned}
+$$
+同时
+$$
+\begin{aligned} \mathbf{E}(Q S+R S+R T-Q T)=& \sum_{q r s t} p(q, r, s, t) q s+\sum p(q, r, s, t) r s \\ &+\sum_{q r s t} p(q, r, s, t) r t-\sum_{q r s t} p(q, r, s, t) q t \\=& \mathbf{E}(Q S)+\mathbf{E}(R S)+\mathbf{E}(R T)-\mathbf{E}(Q T) \end{aligned}
+$$
+所以，我们得到 Bell 不等式
+$$
+\mathbf{E}(Q S)+\mathbf{E}(R S)+\mathbf{E}(R T)-\mathbf{E}(Q T) \leq 2
+$$
+这个结果也叫CHSH不等式
+
+##### EPR实验的反关联性
+
+考虑如下两比特态
+$$
+|\psi\rangle=\frac{|01\rangle-|10\rangle}{\sqrt{2}}
+$$
+如果我们对该态测量$\vec{v} \cdot \vec{\sigma}$，那么如果第一个比特测量结果为$+1$，则第二个比特测量结果为$-1$，反之亦然。
