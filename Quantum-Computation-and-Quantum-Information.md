@@ -403,3 +403,57 @@ NP完全问题：最难的NP问题，若NP完全问题有多项式时间解，�
 问题约化
 
 ![reduce](./image/reduce.png)
+
+#### 一些复杂度类
+
+L：对数时间复杂度
+
+P：多项式时间复杂度
+
+NP：多项式时间内验证
+
+PSPACE：多项式空间
+
+EXP：指数时间复杂度
+$$
+\mathbf{L} \subseteq \mathbf{P} \subseteq \mathbf{N P} \subseteq \mathbf{P S P A C E} \subseteq \mathbf{E X P}
+$$
+尽管该关系被广泛认为是严格的，但没有任何一个式子被证明是严格成立的。不过由时间分层定理可知，$P$是$EXP$的真子集。因此上式至少有一个式子严格成立
+
+时间分层定理：$TIME(f(n))$是$TIME(f(n)\log^2(f(n)))$的真子集
+
+空间分层定理：$SPACE(f(n))$是$SPACE(f(n)\log(f(n)))$的真子集
+
+MAXSNP：可以通过近似方法有效验证的问题集合
+
+BPP(bounded-error probabilistic time): 所以具有以下特性的语言L集合：存在概率图灵机M，如果$x\in L$,那么M有至少$3/4$的概率接受x，如果$x\notin L$,那么M有至少$3/4$的概率拒绝x。这里$3/4$可任选大于$1/2$的数
+
+#### 能量与计算
+
+##### Landauer（第一形式）:
+
+如果一个计算机擦除了一比特信息，那么释放到环境中的能量至少为$k_B T\ln 2$。$k_B$为玻耳兹曼常数，$T$为计算机环境温度
+
+##### Landauer原则（第二形式）:
+
+如果一个计算机擦除了一比特信息，那么环境的熵增至少为$k_B\ln 2$。$k_B$为玻耳兹曼常数
+
+
+
+Landauer原则给出了能量消耗的下限，如果所有计算都是可逆的，那么几乎可以不消耗能量。此时能量损耗主要来自于其他物理过程，例如噪声。
+
+这里给出两种可逆通用门
+
+##### Fredkin门
+
+利用撞球模型可以制造Fredkin门
+
+![fredkin](./image/fredkin.png)
+
+真值表如下
+
+![ftruth](./image/ftruth.png)
+
+##### Toffoli 门
+
+![Toffoli](./image/Toffoli.png)
