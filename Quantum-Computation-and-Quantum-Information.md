@@ -457,3 +457,67 @@ Landauer原则给出了能量消耗的下限，如果所有计算都是可逆的
 ##### Toffoli 门
 
 ![Toffoli](./image/Toffoli.png)
+
+# 量子计算
+
+## 量子线路
+
+### 量子算法
+
+![algorithms](./image/algorithms.png)
+
+### 单量子比特操作
+
+Pauli矩阵
+$$
+X \equiv\left[\begin{array}{ll}{0} & {1} \\ {1} & {0}\end{array}\right] ; \quad Y \equiv\left[\begin{array}{cc}{0} & {-i} \\ {i} & {0}\end{array}\right] ; \quad Z \equiv\left[\begin{array}{cc}{1} & {0} \\ {0} & {-1}\end{array}\right]
+$$
+
+Hadamared门，相位门，$\pi/8$门
+
+$$
+H=\frac{1}{\sqrt{2}}\left[\begin{array}{cc}{1} & {1} \\ {1} & {-1}\end{array}\right] ; \quad S=\left[\begin{array}{cc}{1} & {0} \\ {0} & {i}\end{array}\right] ; \quad T=\left[\begin{array}{cc}{1} & {0} \\ {0} & {\exp (i \pi / 4)}\end{array}\right]
+$$
+
+$$
+T=\exp (i \pi / 8)\left[\begin{array}{cc}{\exp (-i \pi / 8)} & {0} \\ {0} & {\exp (i \pi / 8)}\end{array}\right]
+$$
+
+关于$\hat{x},\hat{y},\hat{z}$的旋转算符
+$$
+\begin{array}{l}{R_{x}(\theta) \equiv e^{-i \theta X / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} X=\left[\begin{array}{cc}{\cos \frac{\theta}{2}} & {-i \sin \frac{\theta}{2}} \\ 
+{-i \sin \frac{\theta}{2}} & {\cos \frac{\theta}{2}}\end{array}\right]} \\ 
+{R_{y}(\theta) \equiv e^{-i \theta Y / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} Y=\left[\begin{array}{cc}{\cos \frac{\theta}{2}} & {-\sin \frac{\theta}{2}} \\ 
+{\sin \frac{\theta}{2}} & {\cos \frac{\theta}{2}}\end{array}\right]} \\
+{R_{z}(\theta)}  {\equiv e^{-i \theta Z / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} Z=\left[\begin{array}{cc}{e^{-i \theta / 2}} & {0} \\
+{0} & {e^{i \theta / 2}}\end{array}\right]}\end{array}
+$$
+上式由
+$$
+\exp (i A x)=\cos (x) I+i \sin (x) A
+$$
+可得。
+$$
+R_{\hat{n}}(\theta) \equiv \exp (-i \theta \hat{n} \cdot \vec{\sigma} / 2)=\cos \left(\frac{\theta}{2}\right) I-i \sin \left(\frac{\theta}{2}\right)\left(n_{x} X+n_{y} Y+n_{z} Z\right)
+$$
+任意单量子比特算符可以写为如下形式
+$$
+U=\exp (i \alpha) R_{\hat{n}}(\theta)
+$$
+
+$$
+U=e^{i \alpha} R_{z}(\beta) R_{y}(\gamma) R_{z}(\delta)
+$$
+
+$$
+U=e^{i \alpha} R_{\hat{n}}(\beta) R_{\hat{m}}(\gamma) R_{\hat{n}}(\delta)
+$$
+
+若U为单比特酉变换门，则存在满足$ABC=I$的单量子比特酉算符使得
+$$
+U=e^{i \alpha} A X B X C
+$$
+![gate](./image/gate.png)
+
+### 受控操作符
+
