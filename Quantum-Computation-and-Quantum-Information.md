@@ -279,7 +279,9 @@ $$
 
 假设测量之前系统处于$Q = q, R = r, S = s, T = t$ 的概率为$p(q, r, s, t)$，那么
 $$
-\begin{aligned} \mathbf{E}(Q S+R S+R T-Q T) &=\sum_{q r s t} p(q, r, s, t)(q s+r s+r t-q t) \\ & \leq \sum_{q r s t} p(q, r, s, t) \times 2 \\ &=2 \end{aligned}
+\begin{aligned} \mathbf{E}(Q S+R S+R T-Q T) &=\sum_{q r s t} p(q, r, s, t)(q s+r s+r t-q t) \\\\
+& \leq \sum_{q r s t} p(q, r, s, t) \times 2 
+\\\\ &=2 \end{aligned}
 $$
 同时
 $$
@@ -581,7 +583,14 @@ $C^{n}(U)$
 
 ![NCNOT](./image/NCNOT.png)
 $$
-\begin{aligned} C X_{1} C &=X_{1} X_{2} \\ C Y_{1} C &=Y_{1} X_{2} \\ C Z_{1} C &=Z_{1} \\ C X_{2} C &=X_{2} \\ C Y_{2} C &=Z_{1} Y_{2} \\ C Z_{2} C &=Z_{1} Z_{2} \\ R_{z, 1}(\theta) C &=C R_{z, 1}(\theta) \\ R_{x, 2}(\theta) C &=C R_{x, 2}(\theta) \end{aligned}
+\begin{aligned} C X_{1} C &=X_{1} X_{2} \\\\
+C Y_{1} C &=Y_{1} X_{2} \\\\
+C Z_{1} C &=Z_{1} \\\\
+C X_{2} C &=X_{2} \\\\
+C Y_{2} C &=Z_{1} Y_{2} \\\\
+C Z_{2} C &=Z_{1} Z_{2} \\\\ 
+R_{z, 1}(\theta) C &=C R_{z, 1}(\theta) \\\\
+R_{x, 2}(\theta) C &=C R_{x, 2}(\theta) \end{aligned}
 $$
 
 ### 测量
