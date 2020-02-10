@@ -1,3 +1,5 @@
+
+
 本页为Quantum Computation and Quantum Information读书笔记
 
 本书结构如下
@@ -520,4 +522,67 @@ $$
 ![gate](./image/gate.png)
 
 ### 受控操作符
+
+受控操作的一个典型为受控非 C-NOT
+$$
+|c\rangle|t\rangle \rightarrow|c\rangle|t \oplus c\rangle
+$$
+在计算基$|control,target\rangle$下，CNOT的矩阵表示为
+$$
+\left[\begin{array}{llll}{1} & {0} & {0} & {0} \\ {0} & {1} & {0} & {0} \\ {0} & {0} & {0} & {1} \\ {0} & {0} & {1} & {0}\end{array}\right]
+$$
+![cnot](./image/cnot.png)
+
+类似的，控制U变换
+$$
+|c\rangle|t\rangle \rightarrow|c\rangle U^{c}|t\rangle
+$$
+![CU](./image/CU.png)
+
+#### 怎样实施controlled-U变换
+
+##### 单比特控制门
+
+仅需使用单比特操作门和CNOT门
+
+该过程基于分解
+$$
+U=e^{i \alpha} A X B X C
+$$
+
+1. 实现受控相位变换
+   $$
+   |00\rangle \rightarrow|00\rangle, \quad|01\rangle \rightarrow|01\rangle, \quad|10\rangle \rightarrow e^{i \alpha}|10\rangle, \quad|11\rangle \rightarrow e^{i \alpha}|11\rangle
+   $$
+
+![CPhase](/home/g/Documents/lab/ReadNote/quantum/quantum.wiki/image/CPhase.png)
+
+2. 实现受控U变换
+
+   ![Cu](./image/Cu.png)
+
+##### 多比特控制门
+
+$$
+C^{n}(U)\left|x_{1} x_{2} \ldots x_{n}\right\rangle|\psi\rangle=\left|x_{1} x_{2} \ldots x_{n}\right\rangle U^{x_{1} x_{2} \ldots x_{n}}|\psi\rangle
+$$
+
+![mcu](./image/mcu.png)
+
+![2cu](./image/2cu.png)
+
+任意酉变换可以用Hadamard，相位，CNOT和$\pi/8$门进行任意精度要求的近似
+
+![qToffoli](./image/qToffoli.png)
+
+$C^{n}(U)$
+
+![cnu](./image/cnu.png)
+
+![NCNOT](./image/NCNOT.png)
+$$
+\begin{aligned} C X_{1} C &=X_{1} X_{2} \\ C Y_{1} C &=Y_{1} X_{2} \\ C Z_{1} C &=Z_{1} \\ C X_{2} C &=X_{2} \\ C Y_{2} C &=Z_{1} Y_{2} \\ C Z_{2} C &=Z_{1} Z_{2} \\ R_{z, 1}(\theta) C &=C R_{z, 1}(\theta) \\ R_{x, 2}(\theta) C &=C R_{x, 2}(\theta) \end{aligned}
+$$
+
+### 测量
 
