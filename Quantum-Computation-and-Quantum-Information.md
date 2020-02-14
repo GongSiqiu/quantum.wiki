@@ -1,5 +1,9 @@
 
 
+
+
+
+
 本页为Quantum Computation and Quantum Information读书笔记
 
 本书结构如下
@@ -594,12 +598,12 @@ C X_{2} C &=X_{2} \\\\
 C Y_{2} C &=Z_{1} Y_{2} \\\\
 C Z_{2} C &=Z_{1} Z_{2} \\\\ 
 R_{z, 1}(\theta) C &=C R_{z, 1}(\theta) \\\\
-R_{x, 2}(\theta) C &=C R_{x, 2}(\theta) \end{aligned}
+R_{x, 2}(\theta) C &=C R_{x, 2}(\theta) \end{aligned}+
 $$
 
 ### 测量
 
-几乎无可质疑，量子线路中的最后一个元素便是测量。我们用表的符号表示测量基上的投影测量![meter](/home/g/Documents/lab/ReadNote/quantum/quantum.wiki/image/meter.png)
+几乎无可质疑，量子线路中的最后一个元素便是测量。我们用表的符号表示测量基上的投影测量![meter](./image/meter.png)
 
 量子线路中有两条重要的原理
 
@@ -608,5 +612,72 @@ $$
 
 
 
-一般认为测量是一个不可逆的过程，它摧毁了量子信息，代之以经典信息。然而在一些精心设计的情况下，这也不是必然发生的。测量要可逆，它必须不揭示被测量子态的任何信息。
+一般认为测量是一个不可逆的过程，它破坏了量子信息，代之以经典信息。然而在一些精心设计的情况下，这也不是必然发生的。测量要可逆，它必须不揭示被测量子态的任何信息。
 
+测量一般默认在计算基下测量，但我们经常需要在其他基下测量，此时我们只需要进行一个酉变换将我们所需的基变换到计算基下即可。例如
+
+![measure](./image/measure.png)
+
+进行Bell态基矢下的测量
+
+当被测量的量子比特是控制量子比特时，测量和量子门对易![measuregate](./image/measuregate.png)
+
+### 通用量子门
+
+如果用一组门的量子线路可以以任意精度近似任意的酉运算,则称这组门对量子计算是通用的。
+
+#### 二级酉门是通用的
+
+考虑一个作用在d维希尔伯特空间上的酉矩阵U。在本节，我们将解释怎样将U分解为二级酉矩阵的乘积。二级酉矩阵即只对两个或更少向量元素有着非平凡作用的酉矩阵。
+
+以三阶酉矩阵为例
+$$
+U=\left[\begin{array}{lll}{a} & {d} & {g} \\ {b} & {e} & {h} \\ {c} & {f} & {j}\end{array}\right]
+$$
+我们将寻找二级酉矩阵$U_{1}, \ldots, U_{3}$使得
+$$
+U_{3} U_{2} U_{1} U=I
+$$
+因此
+$$
+U=U_{1}^{\dagger} U_{2}^{\dagger} U_{3}^{\dagger}
+$$
+因为$U_{1},U_{2},U_{3}$都是二级酉矩阵，$U_{1}^{\dagger} ,U_{2}^{\dagger} ,U_{3}^{\dagger}$也为二级酉矩阵
+
+下面开始构建这些矩阵
+
+如果$b=0$，那么令
+$$
+U_{1} \equiv\left[\begin{array}{lll}{1} & {0} & {0} \\ {0} & {1} & {0} \\ {0} & {0} & {1}\end{array}\right]
+$$
+如果$b\neq 0$，那么令
+$$
+U_{1} \equiv\left[\begin{array}{ccc}{\frac{a^{*}}{\sqrt{|a|^{2+}|b|^{2}}}} & {\frac{b^{*}}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\ {\frac{b}{\sqrt{|a|^{2}+|b|^{2}}}} & {\frac{-a}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\  0 & {0} & {1}\end{array}\right]
+$$
+我们得到
+$$
+U_{1} U=\left[\begin{array}{ccc}{a^{\prime}} & {d^{\prime}} & {g^{\prime}} \\ {0} & {e^{\prime}} & {h^{\prime}} \\ {c^{\prime}} & {f^{\prime}} & {j^{\prime}}\end{array}\right]
+$$
+类似的，如果$c'=0$，那么令
+$$
+U_{2} \equiv\left[\begin{array}{lll}{a^{\prime *}} & {0} & {0} \\ {0} & {1} & {0} \\ {0} & {0} & {1}\end{array}\right]
+$$
+如果$c'\neq0$，那么令
+$$
+U_{2} \equiv\left[\begin{array}{ccc}{\frac{a^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{c^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} \\ {0} & {1} & {0} \\ {\frac{c^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{-a^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}}\end{array}\right]
+$$
+这样我们得到
+$$
+U_{2} U_{1} U=\left[\begin{array}{ccc}{1} & {d^{\prime \prime}} & {g^{\prime \prime}} \\ {0} & {e^{\prime \prime}} & {h^{\prime \prime}} \\ {0} & {f^{\prime \prime}} & {j^{\prime \prime}}\end{array}\right]
+$$
+因为$U,U_1,U_2$为酉矩阵，所以$U_{2} U_{1} U$也为酉矩阵，所以$d^{\prime \prime}=g^{\prime \prime}=0$
+
+最后令
+$$
+U_{3} \equiv\left[\begin{array}{ccc}{1} & {0} & {0} \\ {0} & {e^{n *}} & {f^{\prime \prime *}} \\ {0} & {h^{\prime \prime *}} & {j^{\prime \prime *}}\end{array}\right]
+$$
+更一般的，对于d维的情况，类似的，我们也可以找到二级酉矩阵$U_{1}, \ldots, U_{d-1}$使得左上角的元素为1，第一行以及第一列的其他元素均为0。对于d-1维矩阵重复该过程，最终我们可以得到任意$d\times d$酉矩阵可以写为
+$$
+U=V_{1} \ldots V_{k}
+$$
+这里$V_i$是二级酉矩阵并且$k \leq(d-1)+(d-2)+\cdots+1=d(d-1)/2$
