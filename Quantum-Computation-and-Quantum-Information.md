@@ -681,3 +681,34 @@ $$
 U=V_{1} \ldots V_{k}
 $$
 这里$V_i$是二级酉矩阵并且$k \leq(d-1)+(d-2)+\cdots+1=d(d-1)/2$
+
+上述结果的一个推论为n比特的任何一个酉矩阵可以写成最多$2^{n-1}\left(2^{n}-1\right)$个二级酉矩阵的乘积
+
+#### 单量子比特和CNOT门是通用的
+
+单量子比特门和CNOT门组合在一起可以用来实现任意一个n量子比特的态空间中二级酉操作。
+
+假设U是n量子比特量子计算机上的一个二级酉矩阵。假设U非平凡地作用在计算基$|s\rangle$和$|t\rangle$张成的空间上。
+
+其中$s=s_{1} \dots s_{n}$,$t=t_{1} \dots t_{n}$是s和t的二进制展开。令$\tilde{U}$为U的非平凡$2\times 2$酉子矩阵；$\tilde{U}$可以认为是单个量子比特的酉算符。
+
+我们将通过格雷码，仅利用单量子比特门和CNOT门构建线路实现U
+
+令$g_1$到$g_m$为连接s到t的格雷码，$g_1=s$,$g_m=t$
+
+实施U的过程为依次进行操作使得$\left|g_{1}\right\rangle \rightarrow\left|g_{2}\right\rangle \rightarrow \ldots \rightarrow\left|g_{m-1}\right\rangle$,然后实施$C-\tilde{U}$操作，目标比特为$g_{m-1}$和$g_m$不同的单个比特，然后逆向操作第一步，$\left|g_{m-1}\right\rangle \rightarrow\left|g_{m-2}\right\rangle \rightarrow \ldots \rightarrow\left|g_{1}\right\rangle$
+
+例如我们想要实现如下二级酉变换
+$$
+U=\left[\begin{array}{llllllll}{a} & {0} & {0} & {0} & {0} & {0} & {0} & {c} \\\\ {0} & {1} & {0} & {0} & {0} & {0} & {0} & {0} \\\\ {0} & {0} & {1} & {0} & {0} & {0} & {0} & {0} \\\\ {0} & {0} & {0} & {1} & {0} & {0} & {0} & {0} \\\\ {0} & {0} & {0} & {0} & {1} & {0} & {0} & {0} \\\\ {0} & {0} & {0} & {0} & {0} & {1} & {0} & {0} \\\\ {0} & {0} & {0} & {0} & {0} & {0} & {1} & {0} \\\\ {b} & {0} & {0} & {0} & {0} & {0} & {0} & {d}\end{array}\right]
+$$
+这里a,b,c,d为任意复数使得$\tilde{U} \equiv\left[\begin{array}{ll}{a} & {c} \\\\ {b} & {d}\end{array}\right]$为一个酉矩阵
+
+注意到U只对$|000\rangle$和$|111\rangle$有着非平凡的作用，格雷码如下
+$$
+\begin{array}{ccc}{A} & {B} & {C} \\\\ {0} & {0} & {0} \\\\ {0} & {0} & {1} \\\\ {0} & {1} & {1} \\\\ {1} & {1} & {1}\end{array}
+$$
+线路图如下
+
+![twolevel](image/twolevel.png)
+
