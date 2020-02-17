@@ -632,7 +632,7 @@ $$
 
 以三阶酉矩阵为例
 $$
-U=\left[\begin{array}{lll}{a} & {d} & {g} \\ {b} & {e} & {h} \\ {c} & {f} & {j}\end{array}\right]
+U=\left[\begin{array}{lll}{a} & {d} & {g} \\\\ {b} & {e} & {h} \\\\ {c} & {f} & {j}\end{array}\right]
 $$
 我们将寻找二级酉矩阵$U_{1}, \ldots, U_{3}$使得
 $$
@@ -648,33 +648,45 @@ $$
 
 如果$b=0$，那么令
 $$
-U_{1} \equiv\left[\begin{array}{lll}{1} & {0} & {0} \\ {0} & {1} & {0} \\ {0} & {0} & {1}\end{array}\right]
+U_{1} \equiv\left[\begin{array}{lll}{1} & {0} & {0} \\\\ {0} & {1} & {0} \\\\ {0} & {0} & {1}\end{array}\right]
 $$
 如果$b\neq 0$，那么令
 $$
-U_{1} \equiv\left[\begin{array}{ccc}{\frac{a^{*}}{\sqrt{|a|^{2+}|b|^{2}}}} & {\frac{b^{*}}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\ {\frac{b}{\sqrt{|a|^{2}+|b|^{2}}}} & {\frac{-a}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\  0 & {0} & {1}\end{array}\right]
+U_{1} \equiv\left[\begin{array}{ccc}{\frac{a^{*}}{\sqrt{|a|^{2+}|b|^{2}}}} & {\frac{b^{*}}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\\\
+{\frac{b}{\sqrt{|a|^{2}+|b|^{2}}}} & {\frac{-a}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\\\ 
+0 & {0} & {1}\end{array}\right]
 $$
 我们得到
 $$
-U_{1} U=\left[\begin{array}{ccc}{a^{\prime}} & {d^{\prime}} & {g^{\prime}} \\ {0} & {e^{\prime}} & {h^{\prime}} \\ {c^{\prime}} & {f^{\prime}} & {j^{\prime}}\end{array}\right]
+U_{1} U=\left[\begin{array}{ccc}{a^{\prime}} & {d^{\prime}} & {g^{\prime}} \\\\
+{0} & {e^{\prime}} & {h^{\prime}} \\\\
+{c^{\prime}} & {f^{\prime}} & {j^{\prime}}\end{array}\right]
 $$
 类似的，如果$c'=0$，那么令
 $$
-U_{2} \equiv\left[\begin{array}{lll}{a^{\prime *}} & {0} & {0} \\ {0} & {1} & {0} \\ {0} & {0} & {1}\end{array}\right]
+U_{2} \equiv\left[\begin{array}{lll}{a^{\prime *}} & {0} & {0} \\\\
+{0} & {1} & {0} \\\\
+{0} & {0} & {1}\end{array}\right]
 $$
 如果$c'\neq0$，那么令
 $$
-U_{2} \equiv\left[\begin{array}{ccc}{\frac{a^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{c^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} \\ {0} & {1} & {0} \\ {\frac{c^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{-a^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}}\end{array}\right]
+U_{2} \equiv\left[\begin{array}{ccc}{\frac{a^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{c^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} \\\\
+{0} & {1} & {0} \\\\
+{\frac{c^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{-a^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}}\end{array}\right]
 $$
 这样我们得到
 $$
-U_{2} U_{1} U=\left[\begin{array}{ccc}{1} & {d^{\prime \prime}} & {g^{\prime \prime}} \\ {0} & {e^{\prime \prime}} & {h^{\prime \prime}} \\ {0} & {f^{\prime \prime}} & {j^{\prime \prime}}\end{array}\right]
+U_{2} U_{1} U=\left[\begin{array}{ccc}{1} & {d^{\prime \prime}} & {g^{\prime \prime}} \\\\
+{0} & {e^{\prime \prime}} & {h^{\prime \prime}} \\\\
+{0} & {f^{\prime \prime}} & {j^{\prime \prime}}\end{array}\right]
 $$
 因为$U,U_1,U_2$为酉矩阵，所以$U_{2} U_{1} U$也为酉矩阵，所以$d^{\prime \prime}=g^{\prime \prime}=0$
 
 最后令
 $$
-U_{3} \equiv\left[\begin{array}{ccc}{1} & {0} & {0} \\ {0} & {e^{n *}} & {f^{\prime \prime *}} \\ {0} & {h^{\prime \prime *}} & {j^{\prime \prime *}}\end{array}\right]
+U_{3} \equiv\left[\begin{array}{ccc}{1} & {0} & {0} \\\\
+{0} & {e^{n *}} & {f^{\prime \prime *}} \\\\
+{0} & {h^{\prime \prime *}} & {j^{\prime \prime *}}\end{array}\right]
 $$
 更一般的，对于d维的情况，类似的，我们也可以找到二级酉矩阵$U_{1}, \ldots, U_{d-1}$使得左上角的元素为1，第一行以及第一列的其他元素均为0。对于d-1维矩阵重复该过程，最终我们可以得到任意$d\times d$酉矩阵可以写为
 $$
@@ -696,7 +708,7 @@ $$
 
 令$g_1$到$g_m$为连接s到t的格雷码，$g_1=s$,$g_m=t$
 
-实施U的过程为依次进行操作使得$\left|g_{1}\right\rangle \rightarrow\left|g_{2}\right\rangle \rightarrow \ldots \rightarrow\left|g_{m-1}\right\rangle$,然后实施$C-\tilde{U}$操作，目标比特为$g_{m-1}$和$g_m$不同的单个比特，然后逆向操作第一步，$\left|g_{m-1}\right\rangle \rightarrow\left|g_{m-2}\right\rangle \rightarrow \ldots \rightarrow\left|g_{1}\right\rangle$
+实施U的过程为依次进行操作使得$|g_{1}\rangle \rightarrow|g_{2}\rangle \rightarrow \ldots \rightarrow|g_{m-1}\rangle$,然后实施$C-\tilde{U}$操作，目标比特为$g_{m-1}$和$g_m$不同的单个比特，然后逆向操作第一步，$\left|g_{m-1}\right\rangle \rightarrow\left|g_{m-2}\right\rangle \rightarrow \ldots \rightarrow\left|g_{1}\right\rangle$
 
 例如我们想要实现如下二级酉变换
 $$
@@ -711,4 +723,3 @@ $$
 线路图如下
 
 ![twolevel](image/twolevel.png)
-
