@@ -291,7 +291,7 @@ $$
 同时
 $$
 \begin{aligned} 
-\mathbf{E}(Q S+R S+R T-Q T)=& \sum_{q r s t} p(q, r, s, t) q s+\sum p(q, r, s, t) r s \\ &+\sum_{q r s t} p(q, r, s, t) r t-\sum_{q r s t} p(q, r, s, t) q t \\\\
+\mathbf{E}(Q S+R S+R T-Q T)=& \sum_{q r s t} p(q, r, s, t) q s+\sum p(q, r, s, t) r s \\\\ &+\sum_{q r s t} p(q, r, s, t) r t-\sum_{q r s t} p(q, r, s, t) q t \\\\
 =& \mathbf{E}(Q S)+\mathbf{E}(R S)+\mathbf{E}(R T)-\mathbf{E}(Q T) 
 \end{aligned}
 $$
@@ -319,7 +319,7 @@ $$
 $$
 Alice拿到第一个量子比特，Bob拿到第二个量子比特，他们进行如下测量
 $$
-\begin{aligned} Q &=Z_{1} & & S=\frac{-Z_{2}-X_{2}}{\sqrt{2}} \\ R &=X_{1} & & T=\frac{Z_{2}-X_{2}}{\sqrt{2}} \end{aligned}
+\begin{aligned} Q &=Z_{1} & & S=\frac{-Z_{2}-X_{2}}{\sqrt{2}} \\\\ R &=X_{1} & & T=\frac{Z_{2}-X_{2}}{\sqrt{2}} \end{aligned}
 $$
 经过简单计算可得
 $$
@@ -482,26 +482,26 @@ Landauer原则给出了能量消耗的下限，如果所有计算都是可逆的
 
 Pauli矩阵
 $$
-X \equiv\left[\begin{array}{ll}{0} & {1} \\ {1} & {0}\end{array}\right] ; \quad Y \equiv\left[\begin{array}{cc}{0} & {-i} \\ {i} & {0}\end{array}\right] ; \quad Z \equiv\left[\begin{array}{cc}{1} & {0} \\ {0} & {-1}\end{array}\right]
+X \equiv\left[\begin{array}{ll}{0} & {1} \\\\ {1} & {0}\end{array}\right] ; \quad Y \equiv\left[\begin{array}{cc}{0} & {-i} \\\\ {i} & {0}\end{array}\right] ; \quad Z \equiv\left[\begin{array}{cc}{1} & {0} \\\\ {0} & {-1}\end{array}\right]
 $$
 
 Hadamared门，相位门，$\pi/8$门
 
 $$
-H=\frac{1}{\sqrt{2}}\left[\begin{array}{cc}{1} & {1} \\ {1} & {-1}\end{array}\right] ; \quad S=\left[\begin{array}{cc}{1} & {0} \\ {0} & {i}\end{array}\right] ; \quad T=\left[\begin{array}{cc}{1} & {0} \\ {0} & {\exp (i \pi / 4)}\end{array}\right]
+H=\frac{1}{\sqrt{2}}\left[\begin{array}{cc}{1} & {1} \\\\ {1} & {-1}\end{array}\right] ; \quad S=\left[\begin{array}{cc}{1} & {0} \\\\ {0} & {i}\end{array}\right] ; \quad T=\left[\begin{array}{cc}{1} & {0} \\\\ {0} & {\exp (i \pi / 4)}\end{array}\right]
 $$
 
 $$
-T=\exp (i \pi / 8)\left[\begin{array}{cc}{\exp (-i \pi / 8)} & {0} \\ {0} & {\exp (i \pi / 8)}\end{array}\right]
+T=\exp (i \pi / 8)\left[\begin{array}{cc}{\exp (-i \pi / 8)} & {0} \\\\ {0} & {\exp (i \pi / 8)}\end{array}\right]
 $$
 
 关于$\hat{x},\hat{y},\hat{z}$的旋转算符
 $$
-\begin{array}{l}{R_{x}(\theta) \equiv e^{-i \theta X / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} X=\left[\begin{array}{cc}{\cos \frac{\theta}{2}} & {-i \sin \frac{\theta}{2}} \\ 
-{-i \sin \frac{\theta}{2}} & {\cos \frac{\theta}{2}}\end{array}\right]} \\ 
-{R_{y}(\theta) \equiv e^{-i \theta Y / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} Y=\left[\begin{array}{cc}{\cos \frac{\theta}{2}} & {-\sin \frac{\theta}{2}} \\ 
-{\sin \frac{\theta}{2}} & {\cos \frac{\theta}{2}}\end{array}\right]} \\
-{R_{z}(\theta)}  {\equiv e^{-i \theta Z / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} Z=\left[\begin{array}{cc}{e^{-i \theta / 2}} & {0} \\
+\begin{array}{l}{R_{x}(\theta) \equiv e^{-i \theta X / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} X=\left[\begin{array}{cc}{\cos \frac{\theta}{2}} & {-i \sin \frac{\theta}{2}} \\\\ 
+{-i \sin \frac{\theta}{2}} & {\cos \frac{\theta}{2}}\end{array}\right]} \\\\ 
+{R_{y}(\theta) \equiv e^{-i \theta Y / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} Y=\left[\begin{array}{cc}{\cos \frac{\theta}{2}} & {-\sin \frac{\theta}{2}} \\\\ 
+{\sin \frac{\theta}{2}} & {\cos \frac{\theta}{2}}\end{array}\right]} \\\\
+{R_{z}(\theta)}  {\equiv e^{-i \theta Z / 2}=\cos \frac{\theta}{2} I-i \sin \frac{\theta}{2} Z=\left[\begin{array}{cc}{e^{-i \theta / 2}} & {0} \\\\
 {0} & {e^{i \theta / 2}}\end{array}\right]}\end{array}
 $$
 上式由
@@ -539,7 +539,7 @@ $$
 $$
 在计算基$|control,target\rangle$下，CNOT的矩阵表示为
 $$
-\left[\begin{array}{llll}{1} & {0} & {0} & {0} \\ {0} & {1} & {0} & {0} \\ {0} & {0} & {0} & {1} \\ {0} & {0} & {1} & {0}\end{array}\right]
+\left[\begin{array}{llll}{1} & {0} & {0} & {0} \\\\ {0} & {1} & {0} & {0} \\\\ {0} & {0} & {0} & {1} \\\\ {0} & {0} & {1} & {0}\end{array}\right]
 $$
 ![cnot](./image/cnot.png)
 
