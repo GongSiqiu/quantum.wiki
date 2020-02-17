@@ -651,7 +651,9 @@ $$
 U_{1} \equiv\left[\begin{array}{lll}{1} & {0} & {0} \\\\ {0} & {1} & {0} \\\\ {0} & {0} & {1}\end{array}\right]
 $$
 如果$b\neq 0$，那么令
-
+$$
+U_{1} \equiv\left[\begin{array}{lll}{1} & {0} & {0} \\\\ {0} & {1} & {0} \\\\ {0} & {0} & {1}\end{array}\right]
+$$
 $$
 U_{1} \equiv
 \left[
