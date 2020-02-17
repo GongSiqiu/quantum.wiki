@@ -565,7 +565,7 @@ $$
    |00\rangle \rightarrow|00\rangle, \quad|01\rangle \rightarrow|01\rangle, \quad|10\rangle \rightarrow e^{i \alpha}|10\rangle, \quad|11\rangle \rightarrow e^{i \alpha}|11\rangle
    $$
 
-![CPhase](/home/g/Documents/lab/ReadNote/quantum/quantum.wiki/image/CPhase.png)
+![CPhase](image/CPhase.png)
 
 2. 实现受控U变换
 
@@ -651,47 +651,61 @@ $$
 U_{1} \equiv\left[\begin{array}{lll}{1} & {0} & {0} \\\\ {0} & {1} & {0} \\\\ {0} & {0} & {1}\end{array}\right]
 $$
 如果$b\neq 0$，那么令
+
 $$
 U_{1} \equiv\left[\begin{array}{ccc}{\frac{a^{*}}{\sqrt{|a|^{2+}|b|^{2}}}} & {\frac{b^{*}}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\\\
 {\frac{b}{\sqrt{|a|^{2}+|b|^{2}}}} & {\frac{-a}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\\\ 
 0 & {0} & {1}\end{array}\right]
 $$
+
 我们得到
+
 $$
 U_{1} U=\left[\begin{array}{ccc}{a^{\prime}} & {d^{\prime}} & {g^{\prime}} \\\\
 {0} & {e^{\prime}} & {h^{\prime}} \\\\
 {c^{\prime}} & {f^{\prime}} & {j^{\prime}}\end{array}\right]
 $$
+
 类似的，如果$c'=0$，那么令
+
 $$
 U_{2} \equiv\left[\begin{array}{lll}{a^{\prime *}} & {0} & {0} \\\\
 {0} & {1} & {0} \\\\
 {0} & {0} & {1}\end{array}\right]
 $$
+
 如果$c'\neq0$，那么令
+
 $$
 U_{2} \equiv\left[\begin{array}{ccc}{\frac{a^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{c^{\prime *}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} \\\\
 {0} & {1} & {0} \\\\
 {\frac{c^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}} & {0} & {\frac{-a^{\prime}}{\sqrt{\left|a^{\prime}\right|^{2}+\left|c^{\prime}\right|^{2}}}}\end{array}\right]
 $$
+
 这样我们得到
+
 $$
 U_{2} U_{1} U=\left[\begin{array}{ccc}{1} & {d^{\prime \prime}} & {g^{\prime \prime}} \\\\
 {0} & {e^{\prime \prime}} & {h^{\prime \prime}} \\\\
 {0} & {f^{\prime \prime}} & {j^{\prime \prime}}\end{array}\right]
 $$
+
 因为$U,U_1,U_2$为酉矩阵，所以$U_{2} U_{1} U$也为酉矩阵，所以$d^{\prime \prime}=g^{\prime \prime}=0$
 
 最后令
+
 $$
 U_{3} \equiv\left[\begin{array}{ccc}{1} & {0} & {0} \\\\
 {0} & {e^{n *}} & {f^{\prime \prime *}} \\\\
 {0} & {h^{\prime \prime *}} & {j^{\prime \prime *}}\end{array}\right]
 $$
+
 更一般的，对于d维的情况，类似的，我们也可以找到二级酉矩阵$U_{1}, \ldots, U_{d-1}$使得左上角的元素为1，第一行以及第一列的其他元素均为0。对于d-1维矩阵重复该过程，最终我们可以得到任意$d\times d$酉矩阵可以写为
+
 $$
 U=V_{1} \ldots V_{k}
 $$
+
 这里$V_i$是二级酉矩阵并且$k \leq(d-1)+(d-2)+\cdots+1=d(d-1)/2$
 
 上述结果的一个推论为n比特的任何一个酉矩阵可以写成最多$2^{n-1}\left(2^{n}-1\right)$个二级酉矩阵的乘积
