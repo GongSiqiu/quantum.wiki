@@ -652,16 +652,12 @@ U_{1} \equiv\left[\begin{array}{lll}{1} & {0} & {0} \\\\ {0} & {1} & {0} \\\\ {0
 $$
 如果$b\neq 0$，那么令
 $$
-U_{1} \equiv\left[\begin{array}{ccc}\frac{a^{*}}{\sqrt{|a|^{2+}|b|^{2}}}} & {\frac{b^{*}}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\\\ {0} & {1} & {0} \\\\ {0} & {0} & {1}\end{array}\right]
-$$
-$$
 U_{1} \equiv
 \left[
 \begin{array}{ccc}
-{
-\frac{a^{*}}{\sqrt{|a|^{2+}|b|^{2}}}} & {\frac{b^{*}}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\\\
-{\frac{b}{\sqrt{|a|^{2}+|b|^{2}}}} & {\frac{-a}{\sqrt{|a|^{2}+|b|^{2}}}} & {0} \\\\ 
-0 & {0} & {1}
+\frac{a^*}{\sqrt{|a|^2+|b|^2}} & \frac{b^*}{\sqrt{|a|^2+|b|^2}} & 0 \\\\
+\frac{b}{\sqrt{|a|^2+|b|^2}} & \frac{-a}{\sqrt{|a|^{2}+|b|^{2}}} & 0 \\\\ 
+0 & 0 & 1
 \end{array}
 \right]
 $$
