@@ -741,3 +741,20 @@ $$
 线路图如下
 
 ![twolevel](image/twolevel.png)
+
+该方法用于n量子比特的任意酉操作需要$O(n^24^n)$单量子比特门和CNOT门
+
+有接近最优的方案需要指数的门
+
+#### 通用操作的分立集
+
+##### 近似酉算符
+
+当使用V代替U时定义误差如下
+$$
+E(U, V) \equiv \max _{|\psi\rangle} \|(U-V)|\psi\rangle \|
+$$
+如果$E(U,V)$足够小，那么任何作用在态$V|\psi\rangle$上的测量都将给出与作用在态$U|\psi\rangle$上近似相同的测量结果统计。
+$$
+\left|P_{U}-P_{V}\right| \leq 2 E(U, V)
+$$
